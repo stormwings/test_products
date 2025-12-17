@@ -1,0 +1,36 @@
+body {
+  background-color: #222;
+  color: #ddd;
+}
+
+.App {
+  padding: 20px;
+}
+
+.product-box {
+  background-color: #333;
+  border: 1px solid #555;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  background-color: #444;
+  color: white;
+  border: 1px solid #666;
+  padding: 5px 10px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+input, textarea {
+  background-color: #2a2a2a;
+  color: white;
+  border: 1px solid #555;
+  padding: 5px;
+}
+
+.error-text {
+  color: #ff5555;
+  font-size: 13px;
+}
